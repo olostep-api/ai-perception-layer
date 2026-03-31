@@ -1,0 +1,6 @@
+langchain>=0.2.10
+langchain-openai>=0.1.7
+openai>=1.30.0
+python-dotenv>=1.0.1
+requests>=2.32.0
+pytest>=8.2.0
